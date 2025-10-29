@@ -1,0 +1,9 @@
+# Ignorar archivos de configuración con credenciales
+snowflake.ini
+
+# Ignorar la carpeta de datos (opcional, pero buena idea)
+data/
+
+# Ignorar cachés de Python
+__pycache__/
+*.pyc
